@@ -1,12 +1,11 @@
 class Solution {
 public:
     string reversePrefix(string s, int k) {
-        int j=k-1;
         int i=0;
-        while(i<j){
-            swap(s[i],s[j]);
+        while(i<k){
+            swap(s[i],s[k-1]);
             i++;
-            j--;
+            k--;
         }
         return s;
     }
