@@ -9,7 +9,6 @@ public:
                 prod *= digit;
                 n= n/10;
             }
-            int k = prod-sum;
-        return k;
+        return (prod-sum);
     }
 };
