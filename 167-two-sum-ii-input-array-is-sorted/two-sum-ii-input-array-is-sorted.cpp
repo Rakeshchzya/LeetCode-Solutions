@@ -5,13 +5,9 @@ public:
         int j=numbers.size()-1;
         while(i<j){
             int sum = numbers[i]+numbers[j];
-            if(sum==target){
-                return{i+1,j+1};
-            }else if(sum>target){
-                j--;
-            }else{
-                i++;
-            }
+          if(sum>target) j--;
+          else if(sum<target) i++;
+          else return{i+1,j+1};
         }
         return{};
     }
